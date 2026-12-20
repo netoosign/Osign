@@ -153,6 +153,8 @@
   "Todo": "All",
   "Filtrar fotografías": "Filter photographs",
   "Personas": "People",
+  "Fauna y producto": "Wildlife and product",
+  "Fauna y producto. Luz natural casi siempre, y bastante paciencia.": "Wildlife and product. Natural light almost always, and plenty of patience.",
   "Fachadas, rótulos e iluminación": "Storefronts, signs and lighting",
   "Objetos y piezas fabricadas": "Objects and fabricated pieces",
   "Objetos y piezas físicas. Del boceto a un prototipo que se pueda tocar.": "Objects and physical pieces. From sketch to a prototype you can touch.",
