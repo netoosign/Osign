@@ -10,10 +10,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EFEFEB;--surface:#F8F8F5;--ink:#373838;--muted:#5C5E5E;--line:#D3D4CF;--leaf:#70803A;--ph:#E0E1DC;--ph-ink:#6A6C6B;--on-ink:#F8F8F5;
---jost:"Jost","Futura","Century Gothic","Helvetica Neue",Arial,sans-serif;box-sizing:border-box;color-scheme:light;
+:root{--bg:#1C1D1D;--surface:#262828;--ink:#ECECE8;--muted:#A5A7A3;--line:#343636;--leaf:#A3B359;--ph:#262828;--ph-ink:#8C8E8E;--on-ink:#1C1D1D;
+--jost:"Jost","Futura","Century Gothic","Helvetica Neue",Arial,sans-serif;box-sizing:border-box;color-scheme:dark;
 padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root{--bg:#1C1D1D;--surface:#262828;--ink:#ECECE8;--muted:#A5A7A3;--line:#343636;--leaf:#A3B359;--ph:#262828;--ph-ink:#8C8E8E;--on-ink:#1C1D1D;color-scheme:dark}}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 var(--jost);-webkit-font-smoothing:antialiased}
@@ -192,7 +191,7 @@ footer{padding-top:24px}
 .stage .cats{display:flex;flex-direction:column}
 .stage .cats li{flex:none}
 .stage .cats a{flex-direction:row;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
-.stage .cats .ph{display:grid;flex:none}
+.stage .cats .ph{display:none}
 .stage .cats small{font-size:.92rem;margin-top:3px}
 .stage .cats:hover a{opacity:1}
 .stage .cats b{font-size:clamp(1.3rem,6.2vw,1.8rem);letter-spacing:.08em}

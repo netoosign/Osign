@@ -351,7 +351,7 @@
   /* ---- CSS (usa las variables del sitio, respeta modo oscuro) ----- */
   var css = [
     /* Oculta la página hasta traducirla: evita ver un destello en español */
-    'html.i18n-pending{background:var(--bg,#EFEFEB)}',
+    'html.i18n-pending{background:var(--bg,#1C1D1D)}',
     'html.i18n-pending body{visibility:hidden}',
     'html.lg-open{overflow:hidden}',
 
